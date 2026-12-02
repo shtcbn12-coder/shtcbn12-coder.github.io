@@ -1,0 +1,26 @@
+/* 開発者サイト共通 */
+:root{--bg:#f6f5f0;--surface:#fff;--line:#e4e1d6;--ink:#1b1b1f;--muted:#5f5d57;--accent:#1b1b1f;--accent-soft:#ffe48a;
+  --font:"Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121316;--surface:#1b1c20;--line:#2d2e33;--ink:#ecebe6;--muted:#a5a39b;--accent:#FFC21A;--accent-soft:#3a2f0e;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.8;font-size:16px;
+  padding:32px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left))}
+main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+header{display:flex;align-items:center;gap:14px}
+header img{width:64px;height:64px;border-radius:15px}
+h1{font-size:24px;line-height:1.4;margin:0;text-wrap:balance}
+h1 small{display:block;font-size:13px;color:var(--muted);font-weight:500}
+h2{font-size:18px;margin:8px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:4px 0 0}
+p,ul,ol{margin:0}
+ul,ol{padding-left:1.4em}
+a{color:var(--accent)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;padding:8px 16px;border-radius:99px;background:var(--accent-soft);text-decoration:none;font-weight:700}
+.meta{color:var(--muted);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--accent-soft);white-space:nowrap}
+.tablebox{overflow-x:auto}
+footer{color:var(--muted);font-size:13px;text-align:center}
